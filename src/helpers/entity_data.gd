@@ -1,4 +1,6 @@
 class_name EntityData
 extends Resource
 
-var pos: Vector3
+@export var id: String
+@export var type: String
+@export var pos: Vector3

@@ -1,7 +1,14 @@
 [gd_scene format=3 uid="uid://boeg4pjdq3riy"]
 
 [ext_resource type="Script" uid="uid://cy1lfwdff1jj8" path="res://src/main/lamp.gd" id="1_bekw5"]
+[ext_resource type="Script" uid="uid://b3list8vjrd02" path="res://src/helpers/entity_data.gd" id="2_71qx5"]
 [ext_resource type="Script" uid="uid://c7sgxxf4jmo58" path="res://src/helpers/interactee.gd" id="2_tcv6m"]
+
+[sub_resource type="Resource" id="Resource_qfrkk"]
+script = ExtResource("2_71qx5")
+id = "Lamp"
+type = "ACTIVATABLE"
+metadata/_custom_type_script = "uid://b3list8vjrd02"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bikiy"]
 albedo_color = Color(1, 0.2509804, 0, 1)
@@ -9,8 +16,10 @@ albedo_color = Color(1, 0.2509804, 0, 1)
 [sub_resource type="SphereShape3D" id="SphereShape3D_bikiy"]
 radius = 1.1204501
 
-[node name="Lamp" type="Node3D" unique_id=727924472]
+[node name="Lamp" type="Node3D" unique_id=586335725]
 script = ExtResource("1_bekw5")
+data = SubResource("Resource_qfrkk")
+metadata/_custom_type_script = "uid://b7ytgj2qr6sw4"
 
 [node name="CSGSphere3D" type="CSGSphere3D" parent="." unique_id=1809970127]
 material = SubResource("StandardMaterial3D_bikiy")

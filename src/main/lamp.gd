@@ -1,5 +1,6 @@
-extends Node3D
+extends Entity
 
+@export var data: EntityData
 @onready var omni_light_3d: OmniLight3D = $OmniLight3D
 @onready var interactee: Interactee = $Interactee
 
@@ -12,5 +13,6 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	pass
 	
-func lamp_switch():
+func lamp_switch() -> Entity:
 	omni_light_3d.visible = not omni_light_3d.visible
+	return self

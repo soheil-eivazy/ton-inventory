@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://csxc4qnfk8wx7"]
+
+[ext_resource type="Script" uid="uid://c7sgxxf4jmo58" path="res://src/helpers/interactee.gd" id="1_dlis8"]
+[ext_resource type="Script" uid="uid://basrcctdi3eto" path="res://src/main/key.gd" id="1_gi88a"]
+[ext_resource type="Script" uid="uid://b3list8vjrd02" path="res://src/helpers/entity_data.gd" id="2_qfrkk"]
+
+[sub_resource type="Resource" id="Resource_gi88a"]
+script = ExtResource("2_qfrkk")
+id = "key"
+type = "PICK_UP"
+metadata/_custom_type_script = "uid://b3list8vjrd02"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bikiy"]
+albedo_color = Color(0.9616663, 0.9614534, 7.70092e-07, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_extfh"]
+radius = 0.99739665
+
+[node name="Key" type="Node3D" unique_id=1034216405]
+script = ExtResource("1_gi88a")
+data = SubResource("Resource_gi88a")
+metadata/_custom_type_script = "uid://b7ytgj2qr6sw4"
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=453754194]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -9.8713926e-11, -0.0022583008)
+radius = 0.05029297
+height = 0.5286865
+material = SubResource("StandardMaterial3D_bikiy")
+
+[node name="Interactee" type="Area3D" parent="." unique_id=28985424]
+script = ExtResource("1_dlis8")
+metadata/_custom_type_script = "uid://c7sgxxf4jmo58"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactee" unique_id=1156094408]
+shape = SubResource("SphereShape3D_extfh")

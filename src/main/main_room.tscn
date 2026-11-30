@@ -1,7 +1,10 @@
 [gd_scene format=3 uid="uid://c7h17ifsnnpcp"]
 
+[ext_resource type="Script" uid="uid://basrcctdi3eto" path="res://src/main/key.gd" id="1_0jnb6"]
 [ext_resource type="PackedScene" uid="uid://d26ok3mhplda3" path="res://src/protag/protag.tscn" id="1_fm6s0"]
 [ext_resource type="PackedScene" uid="uid://boeg4pjdq3riy" path="res://src/main/lamp.tscn" id="2_cctw7"]
+[ext_resource type="PackedScene" uid="uid://b8b4tqr0vuj68" path="res://src/main/door.tscn" id="3_ihake"]
+[ext_resource type="PackedScene" uid="uid://csxc4qnfk8wx7" path="res://src/main/key.tscn" id="5_rxeny"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fm6s0"]
 
@@ -11,6 +14,7 @@ albedo_color = Color(0.09019608, 1, 0.101960786, 1)
 [sub_resource type="Environment" id="Environment_bikiy"]
 
 [node name="MainRoom" type="Node3D" unique_id=1298754063]
+script = ExtResource("1_0jnb6")
 
 [node name="Protag" parent="." unique_id=844117783 instance=ExtResource("1_fm6s0")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.4012637)
@@ -42,14 +46,14 @@ use_collision = true
 size = Vector3(15.1067505, 6.7092285, 1.524292)
 
 [node name="CSGBox3D6" type="CSGBox3D" parent="." unique_id=591933498]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6772947, 2.813211, -0.93666935)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.170619, 2.813211, -0.93666935)
 use_collision = true
-size = Vector3(5.19693, 6.7092285, 1.524292)
+size = Vector3(6.2102814, 6.7092285, 1.524292)
 
 [node name="CSGBox3D7" type="CSGBox3D" parent="." unique_id=103105777]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2980976, 2.813211, -0.93666935)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9881992, 2.813211, -0.93666935)
 use_collision = true
-size = Vector3(5.19693, 6.7092285, 1.524292)
+size = Vector3(5.8167267, 6.7092285, 1.524292)
 
 [node name="Light" type="CSGSphere3D" parent="." unique_id=2131108826]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5105095, 3.9406042, 8.128091)
@@ -122,3 +126,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6321464, -8.066357)
 
 [node name="Lamp2" parent="." unique_id=2020338176 instance=ExtResource("2_cctw7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0065129, 1.6321464, -8.234398)
+
+[node name="Door" parent="." unique_id=87204425 instance=ExtResource("3_ihake")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.57624245, 1.0740905, -0.96930075)
+
+[node name="Key" parent="." unique_id=1034216405 instance=ExtResource("5_rxeny")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8553145, 1.443681, 5.3402014)
