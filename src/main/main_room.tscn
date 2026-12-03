@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c7h17ifsnnpcp"]
 
-[ext_resource type="Script" uid="uid://basrcctdi3eto" path="res://src/main/key.gd" id="1_0jnb6"]
+[ext_resource type="Script" uid="uid://b7o6b8onouobj" path="res://src/main/main_room.gd" id="1_0jnb6"]
 [ext_resource type="PackedScene" uid="uid://d26ok3mhplda3" path="res://src/protag/protag.tscn" id="1_fm6s0"]
 [ext_resource type="PackedScene" uid="uid://boeg4pjdq3riy" path="res://src/main/lamp.tscn" id="2_cctw7"]
 [ext_resource type="PackedScene" uid="uid://b8b4tqr0vuj68" path="res://src/main/door.tscn" id="3_ihake"]
@@ -130,5 +130,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0065129, 1.6321464, -8.234
 [node name="Door" parent="." unique_id=87204425 instance=ExtResource("3_ihake")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.57624245, 1.0740905, -0.96930075)
 
-[node name="Key" parent="." unique_id=1034216405 instance=ExtResource("5_rxeny")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8553145, 1.443681, 5.3402014)
+[node name="Key" parent="." unique_id=1137344853 instance=ExtResource("5_rxeny")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2174945, 1.9301353, 5.655714)

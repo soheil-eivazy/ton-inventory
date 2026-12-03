@@ -1,10 +1,13 @@
 extends Entity
 
+signal interacted(Entity)
+
 @export var data: EntityData
 @onready var interactee: Interactee = $Interactee
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	id = "door"
 	interactee.activate.connect(open)
 
 
@@ -12,5 +15,5 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-func open() -> Entity:
-	return self
+func open():
+	interacted.emit(self)
