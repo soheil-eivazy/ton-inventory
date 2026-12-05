@@ -9,7 +9,6 @@ func _ready() -> void:
 	door.interacted.connect(interacted)
 	key.picking_up.connect(picking_up)
 
-
 func picking_up(entity: Entity):
 	Inventory.add(entity.id)
 	entity.queue_free()
