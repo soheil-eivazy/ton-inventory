@@ -11,7 +11,7 @@ func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event is InputEventMouseMotion:
+	if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED and event is InputEventMouseMotion:
 		rotation_degrees.y -= event.relative.x * CAMERA_SPEED
 		%Camera3D.rotation_degrees.x -= event.relative.y * CAMERA_SPEED
 		%Camera3D.rotation_degrees.x = clamp(
@@ -19,7 +19,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		)
 		
 	elif event.is_action_pressed("ui_cancel"):
-		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		else:
+			Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 		
 func _physics_process(delta: float) -> void:
 	

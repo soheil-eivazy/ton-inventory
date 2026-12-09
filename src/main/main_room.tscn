@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://boeg4pjdq3riy" path="res://src/main/lamp.tscn" id="2_cctw7"]
 [ext_resource type="PackedScene" uid="uid://b8b4tqr0vuj68" path="res://src/main/door.tscn" id="3_ihake"]
 [ext_resource type="PackedScene" uid="uid://csxc4qnfk8wx7" path="res://src/main/key.tscn" id="5_rxeny"]
-[ext_resource type="PackedScene" uid="uid://cngafd4fy2r0r" path="res://src/main/item_menu.tscn" id="6_rxeny"]
+[ext_resource type="PackedScene" uid="uid://dbiaew40rjlki" path="res://src/main/menu.tscn" id="6_rxeny"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fm6s0"]
 
@@ -134,8 +134,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.57624245, 1.0740905, -0.96
 [node name="Key" parent="." unique_id=1137344853 instance=ExtResource("5_rxeny")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2174945, 1.9301353, 5.655714)
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=913017649]
-process_mode = 2
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1789885891]
 
-[node name="ItemMenu" parent="CanvasLayer" unique_id=1216445644 instance=ExtResource("6_rxeny")]
-mouse_filter = 2
+[node name="Menu" parent="CanvasLayer2" unique_id=1243245833 instance=ExtResource("6_rxeny")]
